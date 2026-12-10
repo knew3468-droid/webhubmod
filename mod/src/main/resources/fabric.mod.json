@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "webhub",
+  "version": "${version}",
+  "name": "WebHub Bridge",
+  "description": "Opens a floating browser overlay (YouTube Music, Spotify, Pinterest, any site) from inside Minecraft via a companion Android app.",
+  "authors": ["WebHub"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.webhub.WebHubClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
