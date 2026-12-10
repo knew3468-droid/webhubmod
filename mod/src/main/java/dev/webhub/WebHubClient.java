@@ -21,9 +21,9 @@ public class WebHubClient implements ClientModInitializer {
                 KeyMapping.Category.register(Identifier.fromNamespaceAndPath(MOD_ID, "main"));
 
         openMenuKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-                "key.webhub.open_menu", InputConstants.Type.KEYSYM, InputConstants.KEY_B, category));
+                "key.webhub.open_menu", InputConstants.Type.KEYBOARD, InputConstants.KEY_B, category));
         toggleKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
-                "key.webhub.toggle", InputConstants.Type.KEYSYM, InputConstants.KEY_N, category));
+                "key.webhub.toggle", InputConstants.Type.KEYBOARD, InputConstants.KEY_N, category));
 
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             while (openMenuKey.consumeClick()) {
